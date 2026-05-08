@@ -1,0 +1,23 @@
+# Rust build artifacts
+/target
+**/target/
+**/*.rs.bk
+*.pdb
+
+# Disk images / runtime data
+*.img
+vsfs.img
+
+# Local notes
+notes.md
+
+# LaTeX intermediates
+docs/temp-latex-files/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
